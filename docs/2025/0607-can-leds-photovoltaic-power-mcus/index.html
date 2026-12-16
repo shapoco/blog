@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0">
 
-  <meta name="keywords" content="シャポログ, LED, 静電気, 高電圧, 放電, プリント, Raspberry">
+  <meta name="keywords" content="シャポログ, LED, 光起電力, 静電気, 高電圧, 放電, プリント, Raspberry, 圧電">
   <meta name="description" content="MCU の入力保護ダイオードについて調べている過程で LED の光起電力について思い出し、 もしかして GPIO に繋がった LED に強烈な光を浴びせれば MCU が起動してしてしまうのでは、と思って試してみました。">
 
   <meta name="twitter:card" content="summary_large_image" />
@@ -408,9 +408,9 @@ int main() {
         <li>関連記事を読み込んでいます...</li>
       </ul>
       <script>
-        const my_tags = "LED, 静電気, 高電圧, 放電, プリント, Raspberry".split(',').map(s => s.trim()).filter(s => s != '');
+        const my_tags = "LED, 光起電力, 静電気, 高電圧, 放電, プリント, Raspberry, 圧電".split(',').map(s => s.trim()).filter(s => s != '');
         const ul = document.querySelector('#related_articles');
-        fetch('/index.json?a264128e')
+        fetch('/index.json?bbfdb0f2')
           .then(response => response.json())
           .then(json_obj => {
             const articles = json_obj.articles.reverse();

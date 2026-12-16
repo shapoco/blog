@@ -40,6 +40,7 @@ TG12864B
 Thumby
 Twitter
 Waveshare
+圧電
 アニメーション
 液晶
 コイル
@@ -49,6 +50,7 @@ Waveshare
 静電気
 パルス密度変調
 ハンダ
+光起電力
 備忘録
 ブラウン管
 プリンタ

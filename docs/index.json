@@ -494,11 +494,13 @@
       "card_image_url": "/2025/0607-can-leds-photovoltaic-power-mcus/cover.jpg",
       "tags": [
         "LED",
+        "光起電力",
         "静電気",
         "高電圧",
         "放電",
         "プリント",
-        "Raspberry"
+        "Raspberry",
+        "圧電"
       ]
     },
     {
@@ -533,6 +535,7 @@
       "twitter_card_size": "summary",
       "card_image_url": "/2025/0822-piezo-speaker-powers-mcu/thumbnail.jpg",
       "tags": [
+        "圧電",
         "静電気",
         "高電圧",
         "LCD",
@@ -633,6 +636,7 @@
         "ST7789",
         "Waveshare",
         "液晶",
+        "圧電",
         "SPI",
         "LED",
         "プリント",
@@ -793,6 +797,7 @@
         "LCD",
         "Raspberry",
         "SPI",
+        "圧電",
         "Twitter",
         "Bluesky",
         "Misskey"
@@ -1025,6 +1030,10 @@
       "count": 6
     },
     {
+      "name": "圧電",
+      "count": 4
+    },
+    {
       "name": "PCB",
       "count": 2
     },
@@ -1143,6 +1152,10 @@
     {
       "name": "高電圧",
       "count": 6
+    },
+    {
+      "name": "光起電力",
+      "count": 1
     },
     {
       "name": "放電",
